@@ -1,18 +1,57 @@
-# Ripix-Rapido-Camera-Integration-
-A dedicated module for the Ripix campus marketplace, focusing on low-latency photo scheduling and camera resource management.
-# Ripix - Peer-to-Peer Campus Photography Marketplace
+# Ripix: Rapido Camera Integration
 
-Ripix is a platform built to democratize on-campus photography by connecting students with affordable, talented student photographers. This specific module focuses on the rapid image capturing, scheduling, and camera resource management ("Rapido Camera") feature.
+Peer-to-peer campus photography marketplace module focused on **low-latency photo scheduling and camera resource management**.
 
-## 📸 Key Features
-* **P2P Matching Engine:** Connects student clients with available photographers on campus based on location and timing.
-* **Rapido Camera Workflow:** A quick-scheduling interface optimized for on-the-spot mini-photoshoots and instant previews.
-* **Safety & Security Architecture:** Designed with campus ecosystem safety boundaries for verified student interactions.
+> **Status:** Design / planning stage. This repository currently holds the project specification; implementation code has not been added yet.
 
-## 🛠️ Tech Stack
-* **Frontend Interface:** React with Vite (Fast, modular component structure)
-* **Backend Services:** Node.js for managing booking states and student matches
-* **Data Visualization/Analytics:** Python-based analysis structures used to study user demographic interests and project metrics.
+## Summary
 
-## 💡 Innovation & Vision
-Ripix was conceptualized as a solution to high professional photography costs, allowing student creators to build portfolios while providing affordable visual content to peers. The platform emphasizes low-latency matching and immediate media scheduling.
+Ripix connects students who want affordable photos with talented student photographers on the same campus. This module, "Rapido Camera", covers quick on-the-spot mini-shoots: finding an available photographer, booking a slot, and managing shared camera resources.
+
+## Key Features (planned)
+
+- **P2P matching:** pair clients with available photographers by location and time.
+- **Rapido Camera workflow:** quick-scheduling flow for on-the-spot mini-photoshoots with instant previews.
+- **Campus safety model:** verified student-to-student interactions only.
+
+## Tech Stack (planned)
+
+| Layer | Choice |
+|---|---|
+| Frontend | React + Vite |
+| Backend | Node.js (booking state and matching) |
+| Analytics | Python (user-interest and project metrics analysis) |
+
+## Architecture Notes
+
+```
+Client (React/Vite)  -->  Booking & Matching API (Node.js)  -->  Data store
+                                      |
+                                      +--> Analytics scripts (Python)
+```
+
+The data store is not yet chosen. The design priority is low-latency matching and immediate scheduling.
+
+## Setup & Run
+
+Not applicable yet: no runnable code is committed. Commands will be added here once the frontend and backend are in place:
+
+```bash
+# frontend (planned)
+# npm install && npm run dev
+
+# backend (planned)
+# npm install && npm start
+```
+
+## Screenshots
+
+_Placeholder: add screenshots to `docs/screenshots/` and link them here._
+
+## Live Demo
+
+_Placeholder: add URL once deployed (e.g., Vercel/Netlify)._
+
+## Motivation
+
+Professional photography is expensive for students. Ripix lets student creators build portfolios while giving peers affordable visual content.
